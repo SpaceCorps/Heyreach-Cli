@@ -1,17 +1,21 @@
-# HeyReach CLI
+# HeyReach CLI: LinkedIn outreach campaigns from your terminal
+
+[![HeyReach CLI: LinkedIn outreach campaigns from your terminal](docs/og-image.png)](https://spacecorps.github.io/Heyreach-Cli/)
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Heyreach-Cli?color=blue&label=version)](https://github.com/SpaceCorps/Heyreach-Cli/releases/latest)
 [![CI](https://github.com/SpaceCorps/Heyreach-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Heyreach-Cli/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/Heyreach-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A high-performance, native command-line tool and autonomous agent interface for the [HeyReach](https://heyreach.io) LinkedIn outreach API. Built in native Rust 2024 for developers, growth engineering teams, and autonomous AI agents.
+**HeyReach CLI** is a command-line client for the [HeyReach](https://heyreach.io) LinkedIn outreach API. Manage campaigns, lead lists, senders, conversations, webhooks and statistics from a shell, a script or an AI agent. It is one native Rust binary with YAML or JSON output and separate accounts for each client.
+
+[Install](#installation) · [Quickstart](#quickstart) · [Commands](#command-reference) · [Documentation](https://spacecorps.github.io/Heyreach-Cli/) · [AI agent guide](https://spacecorps.github.io/Heyreach-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- ⚡ **Sub-3ms Startup**: Compiled as a native static binary with zero runtime dependencies. Cold starts in 1–3 ms.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration**: `heyreach login` and `heyreach accounts add` store API keys securely in native OS vaults (macOS Keychain, Windows DPAPI, Linux Secret Service).
 - 🌐 **Comprehensive HeyReach API Surface**: Full coverage across campaigns, lead lists, leads, sender accounts, conversations, stats, webhooks, and tags.
 - 🤖 **AI Agent Native**: Machine-readable `--json` output, YAML default for terminal readability, structured error envelopes on stderr, and built-in `heyreach agent-readme [--json]`.
@@ -189,6 +193,19 @@ When commands fail, structured error envelopes are written to `stderr` in YAML (
 | `5` | `rate_limited` | HeyReach rate limit reached (300 req/min) |
 | `6` | `invalid_input` | Malformed JSON or invalid argument |
 | `7` | `no_account` | No account specified when multiple exist |
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [LinkedIn CLI](https://github.com/SpaceCorps/Linkedin-Cli) | Fetch profiles and extract posts via Apify. |
+| [Gmail CLI](https://github.com/SpaceCorps/Gmail-Cli) | Search mail, read threads and messages, fetch attachments, write drafts. |
+| [Notify CLI](https://github.com/SpaceCorps/Notify-Cli) | Send notifications to Slack webhooks, email, system alerts and message boxes. |
+| [Product Hunt CLI](https://github.com/SpaceCorps/Producthunt-Cli) | Launches, products and topics from Product Hunt via Apify. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
